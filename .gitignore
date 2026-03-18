@@ -1,0 +1,15 @@
+# dataset
+RAF-DB/
+
+# training results
+result/
+
+# pretrained weights
+models/resnet18_msceleb.pth
+
+# python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
